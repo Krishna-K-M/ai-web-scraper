@@ -1,0 +1,9 @@
+selenium>=4.10.0
+webdriver-manager>=3.8.6
+readability-lxml>=0.8.1
+beautifulsoup4>=4.12.3
+requests>=2.31.0
+ollama>=0.5.3    # official Python client (optional; used if installed)
+spacy>=3.7.0
+streamlit>=1.30.0
+pandas>=2.0.0
